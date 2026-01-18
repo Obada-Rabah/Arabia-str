@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Arabia Law - Website Structure</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 40px;
+            text-align: center;
+            font-size: 28px;
+        }
+        .mindmap {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .section-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+        .root {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 20px;
+            padding: 12px;
+            background: #f9f9f9;
+            border-left: 5px solid #667eea;
+        }
+        .level-1 {
+            margin-left: 0;
+            margin-bottom: 20px;
+            padding: 12px;
+            border-left: 4px solid #764ba2;
+            background: #fafafa;
+        }
+        .level-1-title {
+            font-weight: bold;
+            color: #764ba2;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+        .level-2 {
+            margin-left: 15px;
+            margin-top: 8px;
+            padding: 5px 10px;
+            color: #666;
+            border-left: 2px solid #ddd;
+        }
+        .url {
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            color: #667eea;
+            margin-top: 5px;
+            padding: 4px 8px;
+            background: #f0f0f0;
+            border-radius: 3px;
+            display: inline-block;
+        }
+        .tag-info {
+            margin-left: 15px;
+            margin-top: 8px;
+            padding: 8px;
+            background: #fff3cd;
+            border-left: 3px solid #ffc107;
+            font-size: 12px;
+            color: #333;
+            line-height: 1.5;
+        }
+        @media (max-width: 768px) {
+            .mindmap { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Al Arabia Law - Website Structure</h1>
+        
+        <div class="mindmap">
+            <!-- ENGLISH VERSION -->
+            <div>
+                <div class="section-title">🌐 English Version</div>
+                
+                <div class="root">HOMEPAGE
+                    <div class="url">/en/</div>
+                </div>
+
+                <div class="level-1">
+                    <div class="level-1-title">About Us</div>
+                    <div class="url">/en/about-us/</div>
+                    <div class="level-2">• Our Team</div>
+                    <div class="url" style="margin-left: 15px;">/en/about-us/our-team/</div>
+                    <div class="level-2">• Certificates & Accreditations</div>
+                    <div class="url" style="margin-left: 15px;">/en/about-us/certificates/</div>
+                    <div class="level-2">• Why Us (Our Values)</div>
+                    <div class="url" style="margin-left: 15px;">/en/about-us/why-us/</div>
+                </div>
+
+                <div class="level-1">
+                    <div class="level-1-title">Services</div>
+                    <div class="url">/en/services/</div>
+                    <div class="level-2">• Business Law</div>
+                    <div class="url" style="margin-left: 15px;">/en/services/business-law/</div>
+                    <div class="level-2">• Real Estate</div>
+                    <div class="url" style="margin-left: 15px;">/en/services/real-estate/</div>
+                </div>
+
+                <div class="level-1">
+                    <div class="level-1-title">Insights</div>
+                    <div class="url">/en/insights/</div>
+                    <div class="tag-info">
+                        <strong>Filter by Tags:</strong><br>
+                        • Article Category (Business Law, Real Estate)<br>
+                        • Jurisdiction Comparatives<br>
+                        • Guides<br>
+                        <em>Single page with DB-driven filtering</em>
+                    </div>
+                </div>
+
+                <div class="level-1">
+                    <div class="level-1-title">Sectors</div>
+                    <div class="url">/en/sectors/</div>
+                    <div class="level-2">• Pharmaceutical</div>
+                    <div class="url" style="margin-left: 15px;">/en/sectors/pharmaceutical/</div>
+                    <div class="level-2">• Technology</div>
+                    <div class="url" style="margin-left: 15px;">/en/sectors/technology/</div>
+                    <div class="level-2">• Energy</div>
+                    <div class="url" style="margin-left: 15px;">/en/sectors/energy/</div>
+                    <div class="level-2">• Clean Technology</div>
+                    <div class="url" style="margin-left: 15px;">/en/sectors/clean-technology/</div>
+                </div>
+
+                <div class="level-1">
+                    <div class="level-1-title">Glossary</div>
+                    <div class="url">/en/glossary/</div>
+                    <div class="level-2">• Business Law Terms</div>
+                    <div class="url" style="margin-left: 15px;">/en/glossary/business-law/</div>
+                    <div class="level-2">• Real Estate Terms</div>
+                    <div class="url" style="margin-left: 15px;">/en/glossary/real-estate/</div>
+                </div>
+
+                <div class="level-1">
+                    <div class="level-1-title">Contact Us</div>
+                    <div class="url">/en/contact-us/</div>
+                    <div class="level-2">• All Locations</div>
+                </div>
+            </div>
+
+            <!-- ARABIC VERSION -->
+            <div>
+                <div class="section-title">🌍 Arabic Version (English Slugs)</div>
+                
+                <div class="root">HOMEPAGE
+                    <div class="url">/ar/</div>
+                </div>
+
+                <div class="level-1">
+                    <div class="level-1-title">About Us</div>
+                    <div class="url">/ar/about-us/</div>
+                    <div class="level-2">• Our Team</div>
+                    <div class="url" style="margin-left: 15px;">/ar/about-us/our-team/</div>
+                    <div class="level-2">• Certificates & Accreditations</div>
+                    <div class="url" style="margin-left: 15px;">/ar/about-us/certificates/</div>
+                    <div class="level-2">• Why Us (Our Values)</div>
+                    <div class="url" style="margin-left: 15px;">/ar/about-us/why-us/</div>
+                </div>
+
+                <div class="level-1">
+                    <div class="level-1-title">Services</div>
+                    <div class="url">/ar/services/</div>
+                    <div class="level-2">• Business Law</div>
+                    <div class="url" style="margin-left: 15px;">/ar/services/business-law/</div>
+                    <div class="level-2">• Real Estate</div>
+                    <div class="url" style="margin-left: 15px;">/ar/services/real-estate/</div>
+                </div>
+
+                <div class="level-1">
+                    <div class="level-1-title">Insights</div>
+                    <div class="url">/ar/insights/</div>
+                    <div class="tag-info">
+                        <strong>Filter by Tags:</strong><br>
+                        • Article Category (Business Law, Real Estate)<br>
+                        • Jurisdiction Comparatives<br>
+                        • Guides<br>
+                        <em>Single page with DB-driven filtering</em>
+                    </div>
+                </div>
+
+                <div class="level-1">
+                    <div class="level-1-title">Sectors</div>
+                    <div class="url">/ar/sectors/</div>
+                    <div class="level-2">• Pharmaceutical</div>
+                    <div class="url" style="margin-left: 15px;">/ar/sectors/pharmaceutical/</div>
+                    <div class="level-2">• Technology</div>
+                    <div class="url" style="margin-left: 15px;">/ar/sectors/technology/</div>
+                    <div class="level-2">• Energy</div>
+                    <div class="url" style="margin-left: 15px;">/ar/sectors/energy/</div>
+                    <div class="level-2">• Clean Technology</div>
+                    <div class="url" style="margin-left: 15px;">/ar/sectors/clean-technology/</div>
+                </div>
+
+                <div class="level-1">
+                    <div class="level-1-title">Glossary</div>
+                    <div class="url">/ar/glossary/</div>
+                    <div class="level-2">• Business Law Terms</div>
+                    <div class="url" style="margin-left: 15px;">/ar/glossary/business-law/</div>
+                    <div class="level-2">• Real Estate Terms</div>
+                    <div class="url" style="margin-left: 15px;">/ar/glossary/real-estate/</div>
+                </div>
+
+                <div class="level-1">
+                    <div class="level-1-title">Contact Us</div>
+                    <div class="url">/ar/contact-us/</div>
+                    <div class="level-2">• All Locations</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
